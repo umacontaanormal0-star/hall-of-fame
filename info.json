@@ -1,23 +1,22 @@
-[
-    {
-    "name": "cooltestlmao", 
-    "image": "imgs/1.png",
-    "user_id": "9f6add0cfe87564f2eb7adfa23714e986fb040255fff19bfe44adaddd6e0942a"
+{
+    "9f6add0cfe87564f2eb7adfa23714e986fb040255fff19bfe44adaddd6e0942a":{
+        "name": "cooltestlmao", 
+        "image": "imgs/1.png"
     },
-    {
-    "name": "cooltest2lmao", 
-    "image": "imgs/2.png",
-    "user_id": "9f6add0cfe87564f2eb7adfa23714e986fb040255fff19bfe44adaddd6e0942b"
+
+    "9f6add0cfe87564f2eb7adfa23714e986fb040255fff19bfe44adaddd6e0942b":{
+        "name": "cooltest2lmao", 
+        "image": "imgs/2.png"
     },
-    {
-    "name": "cooltest3lmao", 
-    "image": "imgs/4.png",
-    "user_id": "9f6add0cfe87564f2eb7adfa23714e986fb040255fff19bfe44adaddd6e0942d"
+
+    "9f6add0cfe87564f2eb7adfa23714e986fb040255fff19bfe44adaddd6e0942c":{
+        "name": "cooltest3lmao", 
+        "image": "imgs/4.png"
     },
-    {
-    "name": "daframeeeeeeeeeeee", 
-    "image": "imgs/3.png",
-    "user_id": "9f6add0cfe87564f2eb7adfa23714e986fb040255fff19bfe44adaddd6e0942c"
+
+    "9f6add0cfe87564f2eb7adfa23714e986fb040255fff19bfe44adaddd6e0942d":{
+        "name": "daframeeeeeeeeeeee", 
+        "image": "imgs/3.png"
     }
     
-]
+}
